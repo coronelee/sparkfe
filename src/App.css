@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  font-family: var(--main-font);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: rgb(44, 44, 44);
+  background-image: url('../public/pattern.png');
+  scroll-behavior: smooth;
+  scrollbar-width: 1px;
+  scrollbar-color: rgb(156, 255, 255) var(--primary-color);
+}
+
+body {
+  overflow-x: hidden;
+}
+
+:root {
+  --primary-color: rgb(44, 44, 44);
+  --secondary-color: rgb(92, 80, 69);
+  --white-color: rgb(245, 230, 211);
+  --gold-color: rgb(226, 224, 78);
+  --main-font: "Ubuntu", sans-serif;
+  --muted: rgba(255, 255, 255, 0.5);
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
